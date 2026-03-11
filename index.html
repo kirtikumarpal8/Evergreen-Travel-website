@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Evergreen Travel | Best Travel Agency in India</title>
+<meta name="description" content="Best travel agency in India offering tour packages and luxury holidays.">
+<meta property="og:url" content="https://yourwebsite.com/index.html">
+
+
+    <!-- Primary Meta SEO -->
+<meta name="description" content="Evergreen Travel - Premium travel agency in India offering tour packages, vehicle rentals, corporate travel, and international trips. Book your dream vacation today.">
+<meta name="keywords" content="Travel Agency India, Tour Packages, International Tours, Vehicle Rental, Corporate Travel, Holiday Packages, Evergreen Travel">
+<meta name="author" content="Evergreen Travel">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Evergreen Travel | Premium Travel Agency">
+<meta property="og:description" content="Explore luxury tours, holiday packages, and travel services with Evergreen Travel. Safe, reliable & premium journeys.">
+<meta property="og:image" content="https://yourwebsite.com/images/preview.jpg">
+<meta property="og:url" content="https://yourwebsite.com">
+<meta property="og:site_name" content="Evergreen Travel">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evergreen Travel | Premium Travel Agency">
+<meta name="twitter:description" content="Discover premium travel packages & unforgettable journeys.">
+<meta name="twitter:image" content="https://yourwebsite.com/images/preview.jpg">
+
+<!-- Favicon -->
+<link rel="shortcut icon" href="/cssfolder/imagesfolder/travel icon.png" type="image/x-icon">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f8fafc, #eef2f7);
+            overflow-x: hidden;
+        }
+
+        /* HERO */
+        .hero-section {
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .hero-section::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.15), transparent 60%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-img {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* SERVICES CARDS */
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 30px 60px rgba(0, 128, 0, 0.3);
+        }
+
+        /* SLIDER */
+        .service-slider img {
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            transition: 0.4s;
+        }
+
+        /* BOOKING FORM */
+        .booking-section {
+            background: linear-gradient(135deg, #ffffff, #f1f5f9);
+            border-radius: 40px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.15);
+            padding: 60px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0b1320;
+            color: #cbd5e1;
+        }
+
+        footer a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #22c55e;
+        }
+
+        .footer-social a {
+            font-size: 1.3rem;
+            margin: 0 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🔹 NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <i class="bi bi-leaf-fill text-success me-2 fs-4"></i>
+                Evergreen Travel
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prices.html">Prices</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallerS.html">Gallery</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-success text-white px-3 ms-lg-2" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🔹 HERO -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="fw-bold display-5">Travel Smarter with Evergreen Travel</h1>
+                    <p class="lead mt-3">
+                        Luxury vehicles • Trusted drivers • Local & international journeys
+                    </p>
+                    <button class="btn btn-success btn-lg mt-3">Book Your Journey</button>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://thumbs.dreamstime.com/b/modern-coach-bus-driving-scenic-highway-autumn-rain-luxurious-navigating-wet-amidst-vibrant-landscape-ai-generated-349699741.jpg" class="img-fluid hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 SERVICES -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Premium Services</h2>
+                <p class="text-muted">Comfort • Safety • Reliability</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-bus-front fs-1 text-success"></i>
+                        <h5 class="mt-3">Luxury Buses</h5>
+                        <p>AC & non-AC buses for group travel.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-car-front fs-1 text-success"></i>
+                        <h5 class="mt-3">Car Rentals</h5>
+                        <p>Sedan, SUV & premium vehicles.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-globe fs-1 text-success"></i>
+                        <h5 class="mt-3">Tour Packages</h5>
+                        <p>Domestic & international tours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 SLIDING SERVICES -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Our Vehicles</h2>
+            <div class="row service-slider">
+                <div class="col-md-4"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDrehM6-ifO-t4022-45DvyZOappHoauEkiWd75CLhecQyXQYaYjSWxm7H4opASXD4EKwwbGiaJVTtaw0FnfbUo1QIK_xgYfrf1vlp47simkV1VkdAA9G_1WJtE67Nsfq6q5EkXbp-INw/s1600/7-Star+Luxury+Bus+-+Scania.JPG" class="img-fluid"></div>
+                <div class="col-md-4"><img src="https://www.volvobuses.com/content/dam/volvo-buses/markets/united-kingdom/news/2022/sep/Wexford-Bus-specifies-first-new-Volvo-B11R-9700-for-airport-run.jpg" class="img-fluid"></div>
+                <div class="col-md-4"><img src="https://tse3.mm.bing.net/th/id/OIP.-4iF12LiPV-xNlHrKOEXRgHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 BOOKING FORM -->
+    <section class="py-5">
+        <div class="container booking-section">
+            <h2 class="fw-bold text-center mb-4">Book Your Trip Now</h2>
+
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Full Name">
+                </div>
+                <div class="col-md-6">
+                    <input type="tel" class="form-control" placeholder="Phone Number">
+                </div>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Pickup Location">
+                </div>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Destination">
+                </div>
+                <div class="col-12 text-center">
+                    <button class="btn btn-success btn-lg px-5">Confirm Booking</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 🔹 FOOTER -->
+    <footer class="pt-5 pb-3">
+        <div class="container">
+            <div class="row gy-4">
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-white">
+                        <i class="bi bi-leaf-fill text-success me-2"></i>Evergreen Travel
+                    </h5>
+                    <p class="mt-3">
+                        Trusted travel partner offering premium vehicles, safe journeys,
+                        and memorable travel experiences across India & beyond.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-white">Quick Links</h6>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-white">Contact Info</h6>
+                    <p class="mt-3 mb-1"><i class="bi bi-geo-alt"></i> Mumbai, India</p>
+                    <p class="mb-1"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-envelope"></i> info@evergreentravel.com</p>
+
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <p class="text-center mb-0">
+                © 2026 Evergreen Travel. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* HERO */
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('../images/hero.jpg') center/cover no-repeat;
+}
+
+.hero-text {
+  animation: fadeUp 1s ease;
+}
+
+.hero-slider {
+  position: relative;
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 20px;
+  display: none;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.slider img.active {
+  display: block;
+  animation: fadeIn 1s ease;
+}
+
+/* BUTTON HOVER */
+.btn {
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero-text {
+    text-align: center;
+  }
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('../images/hero.jpg') center/cover no-repeat;
+}

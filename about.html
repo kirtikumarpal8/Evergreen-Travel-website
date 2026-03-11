@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+   <title>About Us | Evergreen Travel Agency</title>
+<meta name="description" content="Learn about Evergreen Travel – a trusted travel agency in India providing premium tour packages, luxury holidays, and reliable travel services.">
+<meta name="keywords" content="About Evergreen Travel, Travel Agency India, Trusted Travel Company, Luxury Tours India">
+<meta property="og:title" content="About Evergreen Travel Agency">
+<meta property="og:description" content="Discover our mission, vision, and passion for creating unforgettable travel experiences.">
+<meta property="og:url" content="https://yourwebsite.com/about.html">
+
+
+    <!-- Primary Meta SEO -->
+<meta name="description" content="Evergreen Travel - Premium travel agency in India offering tour packages, vehicle rentals, corporate travel, and international trips. Book your dream vacation today.">
+<meta name="keywords" content="Travel Agency India, Tour Packages, International Tours, Vehicle Rental, Corporate Travel, Holiday Packages, Evergreen Travel">
+<meta name="author" content="Evergreen Travel">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Evergreen Travel | Premium Travel Agency">
+<meta property="og:description" content="Explore luxury tours, holiday packages, and travel services with Evergreen Travel. Safe, reliable & premium journeys.">
+<meta property="og:image" content="https://yourwebsite.com/images/preview.jpg">
+<meta property="og:url" content="https://yourwebsite.com">
+<meta property="og:site_name" content="Evergreen Travel">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evergreen Travel | Premium Travel Agency">
+<meta name="twitter:description" content="Discover premium travel packages & unforgettable journeys.">
+<meta name="twitter:image" content="https://yourwebsite.com/images/preview.jpg">
+
+<!-- Favicon -->
+<link rel="shortcut icon" href="/cssfolder/imagesfolder/travel icon.png" type="image/x-icon">
+
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f8fafc, #eef2f7);
+        }
+
+        /* ABOUT HERO */
+        .about-hero {
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 140px 0 90px;
+            position: relative;
+        }
+
+        .about-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.12), transparent 65%);
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ABOUT MAIN */
+        .about-section {
+            padding: 80px 0;
+        }
+
+        .about-highlight {
+            background: linear-gradient(135deg, #ffffff, #f1f5f9);
+            border-radius: 30px;
+            padding: 50px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+        }
+
+        /* STATS */
+        .about-stat {
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            transition: 0.4s;
+        }
+
+        .about-stat:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 35px 70px rgba(0, 128, 0, 0.25);
+        }
+
+        /* FEATURE CARDS */
+        .about-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+            height: 100%;
+        }
+
+        .about-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 30px 60px rgba(0, 128, 0, 0.3);
+        }
+
+        .about-card i {
+            font-size: 2.5rem;
+            color: #22c55e;
+        }
+
+        /* CTA */
+        .about-cta {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            color: white;
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🔹 NAVBAR (SAME AS HOME) -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-leaf-fill text-success"></i> Evergreen Travel
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prices.html">Prices</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galler.html">Gallery</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-success text-white px-3 ms-lg-2" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🔹 ABOUT HERO -->
+    <section class="about-hero">
+        <div class="container about-hero-content text-center">
+            <h1 class="fw-bold display-5">
+                <i class="bi bi-leaf-fill text-success"></i> About Evergreen Travel
+            </h1>
+            <p class="lead mt-3">
+                Your trusted partner for safe, comfortable & premium travel experiences
+            </p>
+        </div>
+    </section>
+
+    <!-- 🔹 ABOUT MAIN -->
+    <section class="about-section">
+        <div class="container">
+
+            <!-- STORY -->
+            <div class="about-highlight mb-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-3">Who We Are</h2>
+                        <p class="text-muted">
+                            Evergreen Travel is a professionally managed travel agency specializing in
+                            premium domestic and international travel solutions. We focus on comfort,
+                            safety, reliability, and exceptional customer service.
+                        </p>
+
+                        <p class="text-muted">
+                            From family vacations to corporate travel and group tours, we ensure
+                            seamless planning, reliable transport, and unforgettable journeys.
+                        </p>
+
+                        <a href="contact.html" class="btn btn-success btn-lg mt-3">
+                            Plan Your Journey
+                        </a>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="row g-4">
+                            <div class="col-6">
+                                <div class="about-stat">
+                                    <h3 class="fw-bold text-success">10+</h3>
+                                    <p class="text-muted mb-0">Years Experience</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="about-stat">
+                                    <h3 class="fw-bold text-success">5000+</h3>
+                                    <p class="text-muted mb-0">Happy Clients</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="about-stat">
+                                    <h3 class="fw-bold text-success">100+</h3>
+                                    <p class="text-muted mb-0">Luxury Vehicles</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="about-stat">
+                                    <h3 class="fw-bold text-success">24/7</h3>
+                                    <p class="text-muted mb-0">Customer Support</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FEATURES -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Why Choose Evergreen Travel</h2>
+                <p class="text-muted">We deliver more than travel — we deliver peace of mind</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="about-card text-center">
+                        <i class="bi bi-shield-check"></i>
+                        <h5 class="mt-3">Trusted & Safe</h5>
+                        <p>Verified drivers and insured vehicles.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="about-card text-center">
+                        <i class="bi bi-car-front"></i>
+                        <h5 class="mt-3">Luxury Fleet</h5>
+                        <p>Sedan, SUV, tempo travellers & buses.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="about-card text-center">
+                        <i class="bi bi-map"></i>
+                        <h5 class="mt-3">Expert Planning</h5>
+                        <p>Well-planned routes & tour management.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="about-card text-center">
+                        <i class="bi bi-headset"></i>
+                        <h5 class="mt-3">24/7 Support</h5>
+                        <p>Always available when you need us.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="about-cta text-center mt-5">
+                <h2 class="fw-bold">Ready to Travel with Confidence?</h2>
+                <p class="mt-3">
+                    Let Evergreen Travel handle your journey while you enjoy the destination.
+                </p>
+                <a href="contact.html" class="btn btn-light btn-lg mt-3 px-5">
+                    Get a Free Quote
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 🔹 FOOTER (SAME AS HOME) -->
+    <footer class="bg-dark text-light pt-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h5>Evergreen Travel</h5>
+                    <p>Luxury & reliable travel services across India and worldwide.</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Home</a></li>
+                        <li><a href="services.html" class="text-light">Services</a></li>
+                        <li><a href="gallery.html" class="text-light">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>📞 +91 XXXXX XXXXX</p>
+                    <p>✉️ info@evergreentravel.com</p>
+                </div>
+
+            </div>
+
+            <hr>
+            <p class="text-center mb-0 pb-3">
+                © 2026 Evergreen Travel. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
